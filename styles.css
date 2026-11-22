@@ -469,7 +469,7 @@ html.transitioning, html.transitioning * {
   display: grid;
   grid-template-columns: 1fr 340px;
   gap: 64px;
-  align-items: center;
+  align-items: start;
 }
 
 .about-text h2 { margin-bottom: 20px; }
@@ -514,6 +514,8 @@ html.transitioning, html.transitioning * {
   align-items: center;
   text-align: center;
   gap: 16px;
+  position: sticky;
+  top: 88px;
 }
 
 .profile-avatar {
@@ -1684,7 +1686,7 @@ footer {
 @media (max-width: 900px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .about-grid { grid-template-columns: 1fr; }
-  .about-card { max-width: 400px; margin: 0 auto; }
+  .about-card { max-width: 400px; margin: 0 auto; position: static; }
   .contact-layout { grid-template-columns: 1fr; }
 }
 
