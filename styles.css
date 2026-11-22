@@ -1154,6 +1154,8 @@ html.transitioning, html.transitioning * {
 .cert-badge--dynamics { border-color: rgba(0,120,212,.2); }
 .cert-badge--scrum { border-color: rgba(0,150,80,.25); }
 .cert-badge--scrum:hover { background: rgba(0,150,80,.06); border-color: rgba(0,150,80,.5); color: #006633; }
+.cert-badge--openai { border-color: rgba(16,163,127,.35); }
+.cert-badge--openai:hover { background: rgba(16,163,127,.08); border-color: rgba(16,163,127,.65); color: #0A7D62; }
 
 /* ===== BADGE SHOWCASE ===== */
 .badge-showcase {
