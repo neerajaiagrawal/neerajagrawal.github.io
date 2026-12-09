@@ -19,7 +19,7 @@ window.EVENT = {
   tzLabel: 'CT',
 
   /* Apps Script web app for THIS event's Google Sheet (ends with /exec) – paste it here, then rebuild */
-  scriptUrl: '',
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbz7obaA8Glg0A4SCAOkemHWNw54nNZvOraUkQdT_KVC95WYUvNI8oVenreDYhhwsBI/exec',
 
   /* Guest details used at this event – no phone or email collected */
   fields: {
