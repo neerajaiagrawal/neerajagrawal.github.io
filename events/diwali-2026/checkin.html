@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="logo-192.png">
 <link rel="apple-touch-icon" href="logo-192.png">
 <title>Check-in</title>
-<script src="event.js?v=mxgeogad"></script>
+<script src="event.js?v=mxgff5ic"></script>
 <style>
   /* ---- Tokens (defaults; each event's event.js overrides them) ---- */
   :root {
@@ -46,7 +46,7 @@
     border: 2px dashed rgba(var(--hl-rgb),.85); animation: spin 22s linear infinite; }
   /* wordmark logos: white rounded plate, no ring */
   .logo-rect .logo-wrap { width: calc(var(--logo, 90px) * 1.9); }
-  .logo-rect .logo-wrap img { border-radius: 10px; background: #fff; padding: 8%; object-fit: contain; }
+  .logo-rect .logo-wrap img { border-radius: 10px; background: var(--logo-plate, #fff); padding: var(--logo-pad, 8%); object-fit: contain; }
   .logo-rect .logo-wrap::after { display: none; }
   .logo-rect .logo-wrap.glow::before { border-radius: 30%; inset: -18%; }
   .logo-wrap.enter img { animation: logoIn 1.2s cubic-bezier(.2,.9,.25,1) both; }
@@ -257,7 +257,7 @@
 
 <div class="toast hidden" id="toast"></div>
 
-<script src="event-ui.js?v=mxgeogad"></script>
+<script src="event-ui.js?v=mxgff5ic"></script>
 <script>
 /* All event details (name, colours, Apps Script URL…) come from event.js in this folder. */
 const EV = window.EVENT, NUM = EV.number || {};

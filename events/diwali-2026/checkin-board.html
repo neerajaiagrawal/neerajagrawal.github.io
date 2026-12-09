@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="logo-192.png">
 <link rel="apple-touch-icon" href="logo-192.png">
 <title>Live Arrivals</title>
-<script src="event.js?v=mxgeogad"></script>
+<script src="event.js?v=mxgff5ic"></script>
 <style>
   :root {
     --accent: #B4380C; --accent-dark: #8C2A08; --accent-pale: #FFF0E0;
@@ -42,10 +42,10 @@
   .logo-wrap.orbit::after { content: ''; position: absolute; inset: -9%; border-radius: 50%; z-index: 1;
     border: 2px dashed rgba(var(--hl-rgb),.85); animation: spin 22s linear infinite; }
   .logo-rect .logo-wrap { width: calc(var(--logo, 90px) * 1.9); }
-  .logo-rect .logo-wrap img { border-radius: 10px; background: #fff; padding: 8%; object-fit: contain; }
+  .logo-rect .logo-wrap img { border-radius: 10px; background: var(--logo-plate, #fff); padding: var(--logo-pad, 8%); object-fit: contain; }
   .logo-rect .logo-wrap::after { display: none; }
   .logo-rect .logo-wrap.glow::before { border-radius: 30%; inset: -18%; }
-  .logo-rect footer.hostline img { width: 52px; border-radius: 4px; background: #fff; padding: 2px; object-fit: contain; }
+  .logo-rect footer.hostline img { width: 52px; border-radius: 4px; background: var(--logo-plate, #fff); padding: 2px; object-fit: contain; }
   .logo-wrap.enter img { animation: logoIn 1.2s cubic-bezier(.2,.9,.25,1) both; }
   @keyframes halo { 0%, 100% { opacity: .45; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.08); } }
   @keyframes spin { to { transform: rotate(360deg); } }
@@ -214,7 +214,7 @@
   <footer class="hostline"><img src="logo-192.webp" alt="" width="26" height="26"><span><span data-ev="hostLine"></span><span data-ev-hide-empty="greeting"> · <span data-ev="greeting"></span></span></span></footer>
 </section>
 
-<script src="event-ui.js?v=mxgeogad"></script>
+<script src="event-ui.js?v=mxgff5ic"></script>
 <script>
 /* All event details come from event.js in this folder. */
 const EV = window.EVENT, NUM = EV.number || {};

@@ -68,4 +68,13 @@
     hint(n) { return (N.hint || '').replace(/\{n\}/g, n); }
   };
   window.EV_STORE = k => k + '_' + EV.id;   // per-event storage keys
+
+  // Not connected to a Google Sheet yet → say so instead of failing on sign-in.
+  if (!EV.scriptUrl) {
+    const n = document.createElement('div');
+    n.textContent = 'Setup in progress: this event is not connected to its guest list yet. Please check back shortly.';
+    n.style.cssText = 'background:#FFF4CE;color:#8A5300;font:600 .9rem/1.4 system-ui,sans-serif;text-align:center;padding:10px 16px';
+    document.body.prepend(n);
+    document.querySelectorAll('#loginBtn').forEach(b => { b.disabled = true; b.title = 'Not connected yet'; });
+  }
 })();
